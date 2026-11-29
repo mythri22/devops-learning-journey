@@ -1,7 +1,7 @@
 services:
   app:
     build: ./app
-    image: ghcr.io/mythri22/tasks-api:v1
+    image: ghcr.io/mythri22/tasks-api:v2
     ports:
       - "8000:8000"
     environment:
