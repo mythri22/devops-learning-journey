@@ -13,3 +13,4 @@ A hands-on portfolio project tracking my path to becoming a DevOps engineer — 
 - [ ] Phase 6: Helm
 - [ ] Phase 7: Prometheus/Grafana
 - [ ] Phase 8: Terraform + EKS
+- [DevOps glossary](docs/glossary.md)

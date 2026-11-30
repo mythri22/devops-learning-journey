@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+ name: tasks-api
+ labels:
+  app: tasks-api
+spec:
+ imagePullSecrets:
+  - name: ghcr-cred
+ containers:
+  - name: tasks-api
+    image: ghcr.io/mythri22/tasks-api:v2
+    ports:
+     - containerPort: 8000
